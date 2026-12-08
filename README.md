@@ -1,11 +1,12 @@
-### Hola, soy Gonzalo
+# Hola, soy Gonzalo
 
-Estudiante de primer año de Analista de Sistemas (Buenos Aires, Argentina), buscando mi primera oportunidad como **Trainee o Junior** en desarrollo.
+Estudiante de Análisis de Sistemas (Dolores, Buenos Aires). Busco mi primera oportunidad como Trainee o Junior en QA/testing.
 
-**Actualmente estudiando:**
-- Lógica de programación y Python
-- Próximamente: SQL y control de versiones con Git
+**Qué hice en primer año**
+- SIGEC: sistema web para una cabaña Angus. Trabajé en los requisitos, el diseño y las pruebas. El código lo generé con Claude Code.
+- Sistema escolar en equipo: coordiné 2 áreas.
+- Gestor de clientes en Python y SQLite.
 
-Uso IA como herramienta de trabajo para acelerar la comprensión de conceptos y debuggear de forma más eficiente — no como atajo para evitar entender el código.
+**Qué estoy practicando:** casos de prueba, SQL y lógica de programación.
 
 📫 Contacto: [LinkedIn](https://www.linkedin.com/in/gonzalo-navarro-b93310400/)
